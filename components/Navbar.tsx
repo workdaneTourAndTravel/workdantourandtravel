@@ -52,18 +52,21 @@ const servicesItems = [
   { id: "pcc", href: "/services/uae-pcc-attestation", icon: FileCheck },
 ]
 
+const baseNavClass =
+  "h-10 inline-flex items-center justify-center px-3.5 text-[13px] font-semibold transition-all duration-200 whitespace-nowrap border-b-2 !rounded-none"
+
 const triggerClass = (active: boolean) =>
-  `font-semibold text-[13px] bg-transparent hover:bg-slate-100/60 dark:hover:bg-white/5 data-[state=open]:bg-slate-100/60 dark:data-[state=open]:bg-white/5 transition-colors ${
+  `${baseNavClass} bg-transparent hover:bg-slate-100/60 dark:hover:bg-white/5 data-[state=open]:bg-slate-100/60 dark:data-[state=open]:bg-white/5 ${
     active
-      ? "text-[#C59B27] dark:text-[#DFB75C] border-b-2 border-[#C59B27] dark:border-[#DFB75C] !rounded-none"
-      : "text-slate-700 dark:text-slate-200 hover:text-[#0A1E3F] dark:hover:text-white"
+      ? "text-[#C59B27] dark:text-[#DFB75C] border-[#C59B27] dark:border-[#DFB75C]"
+      : "border-transparent text-slate-700 dark:text-slate-200 hover:text-[#0A1E3F] dark:hover:text-white hover:border-[#C59B27]/40"
   }`
 
 const linkClass = (active: boolean) =>
-  `px-3 py-2 text-[13px] font-semibold transition-colors whitespace-nowrap ${
+  `${baseNavClass} ${
     active
-      ? "text-[#C59B27] dark:text-[#DFB75C] border-b-2 border-[#C59B27] dark:border-[#DFB75C]"
-      : "text-slate-700 dark:text-slate-200 hover:text-[#0A1E3F] dark:hover:text-white"
+      ? "text-[#C59B27] dark:text-[#DFB75C] border-[#C59B27] dark:border-[#DFB75C]"
+      : "border-transparent text-slate-700 dark:text-slate-200 hover:text-[#0A1E3F] dark:hover:text-white hover:border-[#C59B27]/40"
   }`
 
 export default function Navbar() {
