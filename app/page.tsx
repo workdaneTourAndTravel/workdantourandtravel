@@ -28,6 +28,7 @@ import { Pagination, Autoplay } from "swiper/modules"
 
 import HeroSection from "@/components/hero-section"
 import FeaturedPackages from "@/components/featured-packages"
+import Announcements from "@/components/announcements"
 import DestinationCard from "@/components/destination-card"
 import ServiceCard from "@/components/service-card"
 import StoryTestimonial from "@/components/story-testimonial"
@@ -97,6 +98,11 @@ export default function Home() {
         <HeroSection />
 
         <FeaturedPackages />
+
+        {/* Announcements: vacancies and news (data in lib/announcements.ts) */}
+        <AirplaneReveal direction="left-to-right">
+          <Announcements />
+        </AirplaneReveal>
 
         {/* Curated Destinations Section */}
         <AirplaneReveal direction="right-to-left">
